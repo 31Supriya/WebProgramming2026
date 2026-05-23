@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+</head>
+<body>
+
+    <h2>Demonstration of Constructor in ES6</h2>
+
+    <button onclick="showDetails()">Show Student Details</button>
+
+    <p id="result"></p>
+
+    <script>
+        // ES6 Class with Constructor
+        class Student {
+            constructor(name, age) {
+                this.name = name;
+                this.age = age;
+            }
+
+            displayDetails() {
+                return "Student Name: " + this.name + " | Age: " + this.age;
+            }
+        }
+
+        // Function to create object and display output
+        function showDetails() {
+            let student1 = new Student("Rahul", 20);
+            document.getElementById("result").innerText = student1.displayDetails();
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+/* Page styling */
+body {
+    background-color: lightgray;
+    font-family: Arial;
+}
+
+/* Card using Box Model */
+.card {
+    width: 300px;
+    height: 450px;
+    /* BOX MODEL */
+    padding: 20px;          /* Inner space */
+    margin: 70px auto;      /* Outer space */
+    border: 3px solid lightblue; /* Border */
+
+    background-color: white;
+    border-radius: 12px;
+
+    box-shadow: 10px 5px 20px red;  /*x-axis, y-axis, blur, color*/
+    text-align: center;
+}
+
+/* Image styling */
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Headings */
+.card h2 {
+    color: darkred;
+}
+
+.card h3 {
+    margin-top: 15px;
+    color: gray;
+}
+
+/* List */
+.card ul {
+    text-align: left;
+    padding-left: 20px;
+}
+
+/* Steps paragraph */
+.steps {
+    margin: 15px;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    padding: 10px 15px;
+    border: none;
+    background-color: darkred;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color:yellow;
+}

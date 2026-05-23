@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS List Properties Demo</title>
+
+<style>
+
+/* Page style */
+body
+{
+    font-family: Arial;
+    background-color: lightyellow;
+}
+
+/* Heading style */
+h2
+{
+    color: darkblue;
+}
+
+/* Example 1: list-style-type */
+.list1
+{
+    list-style-type: square;   /* square bullets */
+    color: green;
+}
+
+/* Example 2: list-style-position */
+.list2
+{
+    list-style-type: circle;       /*disc, circle, square*/
+    list-style-position: inside;   /* bullet inside the text area , inside,outside */
+    color: purple;
+}
+
+/* Example 3: list-style-image */
+.list3
+{
+    list-style-image: url("https://cdn-icons-png.flaticon.com/16/1828/1828884.png");
+}
+
+/* Example 4: shorthand property */
+.list4
+{
+    list-style: upper-roman inside;  /* decimal	1, 2, 3
+					decimal-leading-zero	01, 02, 03
+					lower-alpha	a, b, c
+					upper-alpha	A, B, C
+					lower-roman	i, ii, iii
+					upper-roman*/
+    color: red;
+}
+
+li
+{
+    padding:5px;
+    font-size:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>1. list-style-type Example</h2>
+<ul class="list1">
+<li>Apple</li>
+<li>Banana</li>
+<li>Cherry</li>
+</ul>
+
+<h2>2. list-style-position Example</h2>
+<ul class="list2">
+<li>Mango</li>
+<li>Orange</li>
+<li>Grapes</li>
+</ul>
+
+<h2>3. list-style-image Example</h2>
+<ul class="list3">
+<li>Milk</li>
+<li>Bread</li>
+<li>Butter</li>
+</ul>
+
+<h2>4. list-style (Shorthand) Example</h2>
+<ol class="list4">
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ol>
+
+</body>
+</html>

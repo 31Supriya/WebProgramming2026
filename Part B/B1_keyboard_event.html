@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Keyboard Events Demo (Interactive)</h3>
+
+<!-- Input with keyboard events -->
+<input type="text" onkeydown="down()" onkeyup="up()" onkeypress="press()">
+
+<p id="output">Press any key...</p>
+
+<script>
+
+// When key is pressed down
+function down()
+{
+    let out = document.getElementById("output");
+    
+    out.innerHTML = "Key is Pressed DOWN";
+    
+    // Change text color randomly
+    out.style.color = "red";
+}
+
+// When key is released
+function up()
+{
+    let out = document.getElementById("output");
+    
+    out.innerHTML = "Key is Released UP";
+    
+    // Change to green
+    out.style.color = "green";
+}
+
+// When key is pressed (character keys)
+function press()
+{
+    let out = document.getElementById("output");
+    
+    out.innerHTML = "Key Pressed (Character Key)";
+    
+    // Change to blue
+    out.style.color = "blue";
+    
+}
+
+</script>
+
+</body>
+</html>

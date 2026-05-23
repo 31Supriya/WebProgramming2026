@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiple Students without Constructor</title>
+</head>
+<body>
+
+    <h2>Multiple Student Creation without Constructor</h2>
+    <p id="output"></p>
+
+    <script>
+        // Creating multiple student objects one by one
+
+        // Student 1
+        let student1 = {
+            name: "Asha",
+            age: 20,
+            course: "BCA"
+        };
+
+        // Student 2
+        let student2 = {
+            name: "Ravi",
+            age: 21,
+            course: "BBA"
+        };
+
+        // Student 3
+        let student3 = {
+            name: "Neha",
+            age: 19,
+            course: "BCom"
+        };
+
+        // Displaying details on webpage
+        document.getElementById("output").innerHTML =
+            "<b>Student 1</b><br>" +
+            "Name: " + student1.name + "<br>" +
+            "Age: " + student1.age + "<br>" +
+            "Course: " + student1.course + "<br><br>" +
+
+            "<b>Student 2</b><br>" +
+            "Name: " + student2.name + "<br>" +
+            "Age: " + student2.age + "<br>" +
+            "Course: " + student2.course + "<br><br>" +
+
+            "<b>Student 3</b><br>" +
+            "Name: " + student3.name + "<br>" +
+            "Age: " + student3.age + "<br>" +
+            "Course: " + student3.course;
+    </script>
+
+</body>
+</html>

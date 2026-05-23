@@ -1,0 +1,42 @@
+<!-- 2. JS program to demonstrate switch statement. -->
+ 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Switch Case Example</title>
+
+
+    <script>
+function checkDay() 
+{
+    let day = document.getElementById("dayInput").value;
+
+    switch(day) 
+    {
+        case 'Monday':
+            document.getElementById("result").innerHTML = "Start of week";
+            break;
+
+        case 'Friday':
+            document.getElementById("result").innerHTML = "Weekend coming";
+            break;
+
+        default:
+            document.getElementById("result").innerHTML = "Midweek";
+    }
+}
+</script>
+
+</head>
+<body>
+
+<h2>Enter a Day</h2>
+
+<input type="text" id="dayInput" placeholder="Enter day (e.g. Monday)">
+<button onclick="checkDay()">Check</button>
+
+<p id="result">    </p>
+
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!-- 4.	JS program to demonstrate constructors.-->
+
+<!DOCTYPE html> <!-- Defines HTML5 document -->
+<html> <!-- Root element of HTML -->
+<body> <!-- Body starts -->
+
+<h3>Enter Student Details</h3> <!-- Heading -->
+
+<!-- Input box to enter name -->
+<input type="text" id="name" placeholder="Enter name">
+
+<!-- Input box to enter age -->
+<input type="number" id="age" placeholder="Enter age">
+
+<!-- Button to create object using constructor -->
+<button onclick="createStudent()">Submit</button>
+
+<!-- Paragraph to display result -->
+<p id="output"></p>
+
+<script>
+
+// Constructor function (used to create objects)
+function Student(name, age) 
+{
+    this.name = name; // 'this.name' assigns value to object property 'name'
+    this.age = age;   // 'this.age' assigns value to object property 'age'
+}
+
+// Function triggered when button is clicked
+function createStudent() 
+{
+    // Get name entered by user
+    let n = document.getElementById("name").value;
+
+    // Get age entered by user
+    let a = document.getElementById("age").value;
+    // Create object using constructor
+    
+    // 'new' keyword:
+    // 1. Creates a new empty object
+    // 2. Calls the constructor function Student()
+    // 3. 'this' refers to the new object
+    // 4. Assigns values (n, a) to object properties
+    let s = new Student(n, a);
+
+    // Display object values
+    // Access properties using object name (s.name, s.age)
+    document.getElementById("output").innerHTML = 
+        s.name + " " + s.age;
+}
+
+</script>
+</body> <!-- Body ends -->
+</html> <!-- HTML ends -->

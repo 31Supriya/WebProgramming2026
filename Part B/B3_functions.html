@@ -1,0 +1,29 @@
+<!-- 3.	JS program to demonstrate functions. -->
+ 
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Enter Your Name</h3>
+
+<input type="text" id="name" placeholder="Enter your name">
+<button onclick="showGreeting()">Greet</button>
+
+<p id="output">     </p>
+
+<script>
+
+
+function showGreeting()     //function
+{
+    let userName = document.getElementById("name").value;
+    document.getElementById("output").innerHTML = greet(userName);
+}
+function greet(userName)  //name is the "name" property of <input> text field
+{
+    return "Hello " + userName;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<html>
+<head>
+<title>Constructor Example</title>
+</head>
+<body>
+
+<script>
+
+// Constructor function
+function Student(name, age, course) {
+    this.name = name;       // property assignment
+    this.age = age;
+    this.course = course;
+
+    // method inside constructor
+    this.display = function() {
+        document.write("Name: " + this.name + "<br>");
+        document.write("Age: " + this.age + "<br>");
+        document.write("Course: " + this.course + "<br><br>");
+    }
+}
+
+// Creating objects using constructor
+let s1 = new Student("Asha", 20, "BCA");
+let s2 = new Student("Ravi", 21, "BBA");
+
+// Calling method
+s1.display();
+s2.display();
+
+</script>
+
+</body>
+</html>
